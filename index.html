@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#08111f">
+  <title>Magnet Rush</title>
+  <link rel="stylesheet" href="styles.css?v=ads-platform-01">
+</head>
+<body>
+  <main class="shell" aria-label="Magnet Rush demo">
+    <section class="game-frame">
+      <canvas id="game" width="640" height="360" aria-label="Magnet Rush game canvas"></canvas>
+      <div class="hud top-left">
+        <strong id="levelLabel">Level 1</strong>
+        <span id="objectiveLabel">Reach the gate</span>
+      </div>
+      <div class="hud top-right">
+        <span id="coinLabel">0</span>
+        <button id="soundButton" type="button" aria-label="Toggle sound">Sound</button>
+        <button id="pauseButton" type="button" aria-label="Pause game">Pause</button>
+      </div>
+      <div class="hud dev-jump" aria-label="Level jump controls">
+        <span>Lv</span>
+        <input id="jumpInput" type="number" min="1" max="50" value="1" inputmode="numeric" aria-label="Level number">
+        <button id="jumpButton" type="button" aria-label="Jump to level">Go</button>
+      </div>
+      <div id="mobileControls" class="mobile-controls" aria-label="Mobile touch controls">
+        <div id="mobileGestureHint" class="mobile-gesture-hint" aria-hidden="true">
+          <span class="mobile-gesture-icon"></span>
+          <span class="mobile-cue mobile-cue-gesture">Swipe</span>
+        </div>
+        <div class="mobile-action-zone">
+          <div class="mobile-action-wrap">
+            <button id="mobileAttractButton" class="mobile-action mobile-action-attract" type="button" aria-label="Attract, hold"></button>
+            <span class="mobile-cue mobile-cue-attract">Attract</span>
+          </div>
+          <div class="mobile-action-wrap">
+            <button id="mobilePulseButton" class="mobile-action mobile-action-pulse" type="button" aria-label="Repulse, tap"></button>
+            <span class="mobile-cue mobile-cue-pulse">Repulse</span>
+          </div>
+        </div>
+      </div>
+      <div id="controlHint" class="control-hint" aria-live="polite"></div>
+      <div id="toast" class="toast" aria-live="polite"></div>
+      <div id="rotateOverlay" class="rotate-overlay" aria-live="polite">
+        <div class="rotate-panel">
+          <strong>Rotate Device</strong>
+          <span>Magnet Rush plays in landscape.</span>
+        </div>
+      </div>
+      <div id="overlay" class="overlay" role="dialog" aria-modal="true" aria-labelledby="overlayTitle" aria-describedby="overlayText">
+        <div class="panel overlay-panel">
+          <p id="overlayKicker" class="kicker">Prototype</p>
+          <img class="brand-logo" src="assets/images/ui/logo.png" alt="Magnet Rush">
+          <h1 id="overlayTitle">Magnet Rush</h1>
+          <p id="overlayText">Hold to attract metal. Release to blast it away.</p>
+          <div id="resultSummary" class="result-summary" hidden aria-live="polite">
+            <div id="resultStars" class="result-stars" aria-label="Stars earned"></div>
+            <div class="result-stats">
+              <div class="result-stat">
+                <span>Coins</span>
+                <strong id="resultCoins">0</strong>
+              </div>
+              <div class="result-stat">
+                <span>Time</span>
+                <strong id="resultTime">0.0s</strong>
+              </div>
+              <div class="result-stat">
+                <span>Best</span>
+                <strong id="resultBest">--</strong>
+              </div>
+            </div>
+          </div>
+          <div id="levelSelectPanel" class="level-select-panel" hidden>
+            <div class="level-select-head">
+              <span id="levelSelectProgress">0/50 cleared</span>
+              <span id="levelSelectCoins">0 coins</span>
+            </div>
+            <div id="levelGrid" class="level-grid" role="list" aria-label="Level select"></div>
+          </div>
+          <div id="settingsPanel" class="settings-panel" hidden>
+            <div class="setting-row">
+              <span class="setting-copy">
+                <strong>SFX</strong>
+                <small>Buttons and gameplay hits</small>
+              </span>
+              <button id="sfxToggleButton" class="toggle-button" type="button" aria-pressed="true">On</button>
+            </div>
+            <div class="setting-row">
+              <span class="setting-copy">
+                <strong>Music</strong>
+                <small>Background loop</small>
+              </span>
+              <button id="musicToggleButton" class="toggle-button" type="button" aria-pressed="true">On</button>
+            </div>
+          </div>
+          <div id="skinPanel" class="skin-panel" hidden>
+            <div class="skin-head">
+              <span id="skinStarProgress">0/150 stars</span>
+              <span id="skinCoinBank">0 coins</span>
+            </div>
+            <div id="skinGrid" class="skin-grid" role="list" aria-label="Effect shop"></div>
+          </div>
+          <div class="actions">
+            <button id="primaryButton" class="primary-action" type="button">Start</button>
+            <button id="secondaryButton" class="secondary-action" type="button">Restart</button>
+            <button id="tertiaryButton" class="tertiary-action" type="button">Levels</button>
+            <button id="quaternaryButton" class="tertiary-action" type="button">Settings</button>
+            <button id="quinaryButton" class="tertiary-action" type="button">Effects</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="src/game.js?v=ads-platform-01"></script>
+</body>
+</html>

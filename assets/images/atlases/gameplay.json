@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "image": "gameplay.png",
+    "size": { "w": 1536, "h": 1536 },
+    "cell": { "w": 384, "h": 384 },
+    "style": "bright arcade sci-fi toy-like sprites",
+    "layout": "4x4 grid, left-to-right, top-to-bottom"
+  },
+  "frames": {
+    "robot_idle": {
+      "frame": { "x": 0, "y": 0, "w": 384, "h": 384 },
+      "sourceSize": { "w": 128, "h": 128 }
+    },
+    "robot_attract": {
+      "frame": { "x": 384, "y": 0, "w": 384, "h": 384 },
+      "sourceSize": { "w": 128, "h": 128 }
+    },
+    "robot_release": {
+      "frame": { "x": 768, "y": 0, "w": 384, "h": 384 },
+      "sourceSize": { "w": 128, "h": 128 }
+    },
+    "coin": {
+      "frame": { "x": 1152, "y": 0, "w": 384, "h": 384 },
+      "sourceSize": { "w": 64, "h": 64 }
+    },
+    "key": {
+      "frame": { "x": 0, "y": 384, "w": 384, "h": 384 },
+      "sourceSize": { "w": 96, "h": 64 }
+    },
+    "scrap_light": {
+      "frame": { "x": 384, "y": 384, "w": 384, "h": 384 },
+      "sourceSize": { "w": 80, "h": 80 }
+    },
+    "obstacle_heavy": {
+      "frame": { "x": 768, "y": 384, "w": 384, "h": 384 },
+      "sourceSize": { "w": 96, "h": 128 }
+    },
+    "spike_strip": {
+      "frame": { "x": 1152, "y": 384, "w": 384, "h": 384 },
+      "sourceSize": { "w": 160, "h": 80 }
+    },
+    "gate_locked": {
+      "frame": { "x": 0, "y": 768, "w": 384, "h": 384 },
+      "sourceSize": { "w": 96, "h": 256 }
+    },
+    "gate_open": {
+      "frame": { "x": 384, "y": 768, "w": 384, "h": 384 },
+      "sourceSize": { "w": 96, "h": 256 }
+    },
+    "spring_pad": {
+      "frame": { "x": 768, "y": 768, "w": 384, "h": 384 },
+      "sourceSize": { "w": 128, "h": 96 }
+    },
+    "boost_pad": {
+      "frame": { "x": 1152, "y": 768, "w": 384, "h": 384 },
+      "sourceSize": { "w": 160, "h": 80 }
+    },
+    "portal_a": {
+      "frame": { "x": 0, "y": 1152, "w": 384, "h": 384 },
+      "sourceSize": { "w": 128, "h": 128 }
+    },
+    "portal_b": {
+      "frame": { "x": 384, "y": 1152, "w": 384, "h": 384 },
+      "sourceSize": { "w": 128, "h": 128 }
+    },
+    "bomb": {
+      "frame": { "x": 768, "y": 1152, "w": 384, "h": 384 },
+      "sourceSize": { "w": 96, "h": 96 }
+    },
+    "chase_wall": {
+      "frame": { "x": 1152, "y": 1152, "w": 384, "h": 384 },
+      "sourceSize": { "w": 256, "h": 720 }
+    }
+  }
+}
